@@ -12,8 +12,8 @@ This academic research project from UC Berkeley's MIDS program (W241 - Experimen
 
 **Key Findings:**
 - Both typographical and phonological errors significantly reduced perceived intelligence ratings (p < 0.001)
-- Phonological errors (e.g., *their→there*): **-1.57 points** effect
-- Typographical errors (e.g., *teh→the*): **-0.73 points** effect
+- Phonological errors (e.g., *their→there*): **-1.14 points** effect
+- Typographical errors (e.g., *teh→the*): **-0.56 points** effect
 - Phonological errors are twice as damaging to perceived intelligence as simple typos
 
 ---
@@ -25,8 +25,8 @@ This academic research project from UC Berkeley's MIDS program (W241 - Experimen
 | **Repository Type** | Monolith |
 | **Project Type** | Data Science / Academic Research |
 | **Primary Language** | R (analysis), Python (visualization) |
-| **Sample Size** | n=1,587 participants |
-| **Data Source** | UC Berkeley XLab |
+| **Sample Size** | 265 participants, 1,587 ratings (209 participants in the main analysis) |
+| **Data Source** | UC Berkeley XLab and Amazon Mechanical Turk |
 
 ---
 

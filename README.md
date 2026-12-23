@@ -5,7 +5,7 @@
 **A Randomized Controlled Trial**
 
 ![Causal Inference](https://img.shields.io/badge/Causal_Inference-RCT-003262)
-![Sample Size](https://img.shields.io/badge/n-1,587-fdb515)
+![Sample Size](https://img.shields.io/badge/n-265-fdb515)
 ![Significance](https://img.shields.io/badge/p-<0.001-3b7ea1)
 ![R](https://img.shields.io/badge/R-4.0.4-276DC3?logo=r)
 ![Python](https://img.shields.io/badge/Python-3.8-3776AB?logo=python)
@@ -24,10 +24,10 @@
 
 | Treatment | Effect on Intelligence Rating | Significance |
 |-----------|-------------------------------|--------------|
-| Phonological errors (e.g., *their→there*) | **-1.57** points | p < 0.001 |
-| Typographical errors (e.g., *teh→the*) | **-0.73** points | p < 0.001 |
+| Phonological errors (e.g., *their→there*) | **-1.14** points | p < 0.001 |
+| Typographical errors (e.g., *teh→the*) | **-0.56** points | p < 0.001 |
 
-**Bottom line:** Phonological errors are twice as damaging to perceived intelligence as simple typos. On a 7-point scale, a single phonological error costs you nearly a quarter of the entire range.
+**Bottom line:** Phonological errors are twice as damaging to perceived intelligence as simple typos. On a 7-point scale, a single phonological error costs you nearly a fifth of the entire range.
 
 ---
 
@@ -35,7 +35,7 @@
 
 Command of language is among the most significant cognitive signals we encounter on social media. When employers screen candidates via social media—with 57% rejecting applicants for "poor communication skills" ([Driver, 2020](https://www.businessnewsdaily.com/2377-social-media-hiring.html))—do grammatical errors unfairly bias perceptions of intelligence?
 
-We conducted a randomized controlled trial (n=1,587) through UC Berkeley's XLab, exposing participants to social media posts containing either **no errors (control)**, **typographical errors**, or **phonological errors**. Participants rated perceived author intelligence on a 7-point Likert scale.
+We conducted a randomized controlled trial in which 265 participants, recruited through UC Berkeley's XLab and Amazon Mechanical Turk, gave 1,587 ratings. The main analysis uses the 209 participants from XLab. We exposed participants to social media posts containing either **no errors (control)**, **typographical errors**, or **phonological errors**. Participants rated perceived author intelligence on a 7-point Likert scale.
 
 Both error types significantly reduced perceived intelligence, but phonological errors (e.g., *your/you're* confusion) proved twice as damaging as typographical errors (e.g., transposed letters). These findings suggest that certain grammatical mistakes carry disproportionate social costs in digital communication.
 
@@ -49,7 +49,7 @@ Both error types significantly reduced perceived intelligence, but phonological 
 
 ```mermaid
 flowchart TD
-    A[Participants n=1,587<br>UC Berkeley XLab] --> B{Random Assignment}
+    A[Participants n=265<br>UC Berkeley XLab and<br>Amazon Mechanical Turk] --> B{Random Assignment}
     B --> C[Control<br>No errors]
     B --> D[Typographical<br>e.g., teh → the]
     B --> E[Phonological<br>e.g., their → there]

@@ -13,7 +13,7 @@
 | **Type** | Monolith — Data Science / Academic Research |
 | **Primary Language** | R (analysis), Python (visualization) |
 | **Architecture** | Data Science Pipeline with Static Site Output |
-| **Sample Size** | n=1,587 participants |
+| **Sample Size** | 265 participants, 1,587 ratings (209 participants in the main analysis) |
 | **Live Site** | [w241-final-project.azurewebsites.net](https://w241-final-project.azurewebsites.net/) |
 
 ---
@@ -60,8 +60,8 @@
 
 | Treatment | Effect on Intelligence Rating | Significance |
 |-----------|-------------------------------|--------------|
-| Phonological errors (e.g., *their→there*) | **-1.57** points | p < 0.001 |
-| Typographical errors (e.g., *teh→the*) | **-0.73** points | p < 0.001 |
+| Phonological errors (e.g., *their→there*) | **-1.14** points | p < 0.001 |
+| Typographical errors (e.g., *teh→the*) | **-0.56** points | p < 0.001 |
 
 **Bottom line:** Phonological errors are twice as damaging to perceived intelligence as simple typos.
 

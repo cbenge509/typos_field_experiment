@@ -108,8 +108,8 @@ This is a **Data Science Pipeline** architecture for an academic research projec
 
 | File | Size | Records | Description |
 |------|------|---------|-------------|
-| `results_04092021_2.csv` | 2.4MB | ~1,587 | Raw Qualtrics export |
-| `final_data_cleaned.csv` | 500KB | ~9,500 | Cleaned, long-format data (6 posts × ~1,587 participants) |
+| `results_04092021_2.csv` | 2.4MB | 306 | Raw Qualtrics export (one row per response) |
+| `final_data_cleaned.csv` | 500KB | 1,587 | Cleaned, long-format data (one row per rating) |
 | `results_pilot.csv` | 16KB | ~40 | Pilot study data |
 
 ### 4.2 Data Schema
@@ -172,13 +172,13 @@ PDF Report              HTML Charts (17 files)
 ### 5.1 Experimental Design
 
 - **Design:** Randomized Controlled Trial (RCT)
-- **Sample Size:** n = 1,587 participants
+- **Sample Size:** 265 participants and 1,587 ratings (209 participants in the main analysis)
 - **Treatment Arms:**
   - Control (no errors)
   - Typographical errors (e.g., "teh" → "the")
   - Phonological errors (e.g., "their" → "there")
 - **Randomization:** Qualtrics built-in randomizer
-- **Data Source:** UC Berkeley XLab
+- **Data Source:** UC Berkeley XLab and Amazon Mechanical Turk
 
 ### 5.2 Statistical Models
 
@@ -209,8 +209,8 @@ polr(intelligence.factor ~ Treatment + controls, method = "logistic")
 
 | Treatment | Effect | SE | p-value |
 |-----------|--------|-----|---------|
-| Phonological | -1.57 | 0.07 | < 0.001 |
-| Typographical | -0.73 | 0.07 | < 0.001 |
+| Phonological | -1.14 | 0.108 | < 0.001 |
+| Typographical | -0.56 | 0.104 | < 0.001 |
 
 ---
 

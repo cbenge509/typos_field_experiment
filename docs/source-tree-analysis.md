@@ -8,7 +8,7 @@ typos_field_experiment/
 ├── R-analysis/                    # Core Statistical Analysis
 │   ├── final_project.Rmd          # Main analysis (580 lines) - treatment effects, robustness checks
 │   ├── pilot_study.Rmd            # Pilot study analysis (219 lines) - power analysis
-│   ├── results_04092021_2.csv     # Main experiment data (2.4MB, n=1,587)
+│   ├── results_04092021_2.csv     # Main experiment data (2.4MB, 306 responses)
 │   ├── final_data_cleaned.csv     # Cleaned dataset (500KB)
 │   └── results_pilot.csv          # Pilot study data (16KB)
 │
@@ -177,7 +177,7 @@ berkeley_palette = {
 ```
 ┌─────────────────────────────────────────────────────────────────────────┐
 │                         DATA COLLECTION                                  │
-│  Qualtrics Survey → results_04092021_2.csv (2.4MB, n=1,587)            │
+│  Qualtrics Survey → results_04092021_2.csv (2.4MB, 306 responses)      │
 └─────────────────────────────────────────────────────────────────────────┘
                                     │
                                     ▼
